@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Syair Harian | HOKBENTOTO &amp; ZIATOGEL</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&amp;family=Cinzel:wght@600;700;900&amp;family=Playfair+Display:ital,wght@1,700&amp;family=Poppins:wght@400;600;800&amp;display=swap" rel="stylesheet" />
+<style>
+body{margin:0;background:#000;color:#fff;font-family:Poppins,Arial,sans-serif;line-height:1.6}
+.content{max-width:700px;margin:30px auto;padding:20px;background:rgba(0,0,0,0.6);border-radius:12px;box-shadow:0 8px 24px rgba(255,215,0,0.3)}
+.content .entry{display:flex;justify-content:center;margin-bottom:20px;padding:20px;border:1px solid #B8860B;border-radius:8px;background:rgba(255,215,0,0.05)}
+
+/* ===== SYAIR CARD (auto-render) ===== */
+.card-wrap{width:100%;max-width:655px;margin:0 auto}
+#syair-card{
+  position:relative;width:960px;height:960px;
+  transform-origin:top left;
+  background-image:url('https://raw.githubusercontent.com/shortcutpro/shortcutpro/main/background.png');
+  background-size:cover;background-position:center;
+  border-radius:8px;overflow:hidden;font-family:'Cinzel',serif;
+  border:2px solid #B8860B;box-sizing:border-box; background-color:#17130c;
+}
+#syair-card .el{position:absolute}
+#syair-card .gt{font-family:'Cinzel Decorative',serif;font-weight:900;color:#e8c84a;text-align:center;display:block;white-space:nowrap;text-shadow:0 2px 8px rgba(0,0,0,.95)}
+#syair-card .gt-syair{font-family:'Playfair Display',serif;font-style:italic;color:#e8c84a;display:block;text-align:center;text-shadow:0 2px 8px rgba(0,0,0,.95)}
+#syair-card img{display:block;object-fit:contain}
+/* tanggal auto-fit di dalam bingkai */
+#date-box{width:288px;text-align:center;overflow:hidden}
+#date-txt{display:inline-block}
+
+*{box-sizing:border-box}
+/* ===== SIDEBAR KIRI: LOGO ONLY, ALIGNED ===== */
+.content{width:calc(100% - 24px);max-width:960px;display:grid;grid-template-columns:190px minmax(0,1fr);gap:12px 16px;align-items:stretch}
+.sidebar{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:10px;background:linear-gradient(155deg,#18150f,#0a0907);border:1px solid #4e4024;border-radius:12px;min-width:0}
+.brand-switch{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.brand-switch button{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:90px;padding:10px;border:1px solid #342d20;border-radius:9px;background:#100f0c;color:#c9ba94;cursor:pointer;transition:background .18s,border-color .18s,box-shadow .18s;overflow:hidden}
+.brand-switch button:hover{background:#211c12;border-color:#94783c}
+.brand-switch button[aria-pressed=true]{background:linear-gradient(145deg,#332713,#17130c);border-color:#d7b454;box-shadow:inset 0 0 0 1px #e4c46d,0 0 12px rgba(215,180,84,.10)}
+.menu-logo{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 2px 6px #0008)}
+.menu-logo[hidden]{display:none}
+.main-panel{min-width:0;display:flex;flex-direction:column;gap:10px}
+.content .entry{padding:clamp(6px,2vw,14px);margin:0;width:100%}
+.card-wrap{max-width:none;min-width:0}
+.toolbar{display:flex;align-items:center;margin:0;width:100%;flex:none}
+.toolbar button{font:700 12px Poppins,Arial,sans-serif;letter-spacing:.3px;min-height:44px;border-radius:8px;cursor:pointer;border:1px solid #e4c46d;padding:10px 15px;transition:background .15s,color .15s;width:100%}
+#download-png{background:#d7b454;color:#171108;white-space:normal;line-height:1.35;overflow-wrap:anywhere}
+#download-png:disabled{opacity:.45;cursor:wait}
+.toolbar button:focus-visible,.brand-switch button:focus-visible{outline:2px solid white;outline-offset:3px}
+.asset-status{grid-column:2;font:12px/1.5 Poppins,Arial,sans-serif;color:#c9ba94;min-height:18px;margin:0;overflow-wrap:anywhere}
+#brand-word{width:324px;height:116px;line-height:116px;text-align:center;font:900 41px/116px 'Cinzel Decorative',serif;color:#e8c84a;text-shadow:0 2px 8px #000}
+#brand-word[hidden],#logo-img[hidden]{display:none}
+#syair-card[data-brand=zia] .gt,#syair-card[data-brand=zia] .gt-syair,#syair-card[data-brand=zia] #brand-word{color:var(--zia-text,#e8c84a)}
+@media(max-width:700px){.content{grid-template-columns:125px minmax(0,1fr);gap:8px 10px;padding:12px}.sidebar{padding:7px;gap:8px}.brand-switch{gap:8px}.brand-switch button{height:68px;padding:7px}}
+@media(max-width:480px){.content{width:calc(100% - 12px);margin:8px auto;padding:6px;grid-template-columns:84px minmax(0,1fr);gap:6px}.sidebar{padding:4px;gap:6px}.brand-switch{gap:6px}.brand-switch button{height:52px;padding:4px}.main-panel{gap:6px}.toolbar button{min-height:36px;padding:5px 2px;font-size:10px;letter-spacing:0}.asset-status{font-size:10px}.content .entry{padding:4px}}
+</style>
+</head>
+<body>
+<div class="content">
+<aside class="sidebar" aria-label="Menu situs">
+  <div class="brand-switch" role="group" aria-label="Situs">
+    <button type="button" data-brand="hokben" aria-pressed="true" aria-label="HOKBENTOTO">
+      <img id="menu-logo-hokben" class="menu-logo" alt="" hidden>
+    </button>
+    <button type="button" data-brand="zia" aria-pressed="false" aria-label="ZIATOGEL">
+      <img id="menu-logo-zia" class="menu-logo" alt="" hidden>
+    </button>
+  </div>
+  <!-- Tambahkan menu situs baru di dalam .brand-switch, sebelum toolbar. -->
+  <div class="toolbar" aria-label="Unduh desain">
+    <button type="button" id="download-png" disabled>↓ Download PNG</button>
+  </div>
+</aside>
+<main class="main-panel">
+<div class="entry">
+<div class="card-wrap">
+<div id="syair-card">
+<div class="el" style="top: 0px; left: 313px;"><img id="logo-img" crossorigin="anonymous" alt="LOGO" style="width: 324px; height: 116px; filter: drop-shadow(0 0 14px rgba(200,150,44,.85));" /><div id="brand-word" hidden>ZIATOGEL</div></div>
+<div class="el" id="date-box" style="top: 138px; left: 336px;"><span id="date-txt" class="gt" style="font-size: 23px; letter-spacing: 2px;"></span></div>
+<div class="el" style="top: 197px; left: 381px;"><img id="pas-img" crossorigin="anonymous" alt="" style="width: 216px; height: 83px; filter: drop-shadow(0 0 18px rgba(200,150,44,.9));" /></div>
+<div class="el" style="top: 283px; left: 266px;"><img id="shio-img" crossorigin="anonymous" alt="" style="width: 452px; height: 451px; filter: drop-shadow(0 0 20px rgba(200,150,44,.7));" /></div>
+<div class="el" style="top: 422px; left: 46px;"><span id="c1" class="gt" style="font-size: 46px; line-height: 1;"></span></div>
+<div class="el" style="top: 424px; left: 215px;"><span id="c2" class="gt" style="font-size: 46px; line-height: 1;"></span></div>
+<div class="el" style="top: 581px; left: 48px;"><span id="c3" class="gt" style="font-size: 46px; line-height: 1;"></span></div>
+<div class="el" style="top: 579px; left: 203px;"><span id="c4" class="gt" style="font-size: 46px; line-height: 1;"></span></div>
+<div class="el" style="top: 325px; left: 766px;">
+<div id="bbfs-num" class="gt" style="font-size: 34px; letter-spacing: 4px; line-height: 1.55;"></div>
+</div>
+<div class="el" style="top: 589px; left: 744px;">
+<div id="tarung-num" class="gt" style="font-size: 31px; letter-spacing: 3px;"></div>
+</div>
+<div class="el" style="top: 756px; left: 372px;"><span id="syair-txt" class="gt-syair" style="font-size: 15px; line-height: 1.75;"></span></div>
+</div>
+</div>
+</div>
+</main>
+<div class="asset-status" id="asset-status" role="status" aria-live="polite"></div>
+</div>
+<script>
+(function(){
+  var RAW='https://raw.githubusercontent.com/shortcutpro/shortcutpro/main/';
+  var PAS_DIR='Logo togel/';
+  function enc(dir,file){ return dir.split('/').map(encodeURIComponent).join('/')+encodeURIComponent(file); }
+  var PASARAN=[
+    'logo singapore.png','logo hongkong-lotto.png','logo sydney lotto.png',
+    'logo toto macau.png','logo cambodia.png','logo bangkok.png',
+    'logo huahin.png','logo poipet.png','logo brunei.png',
+    'logo magnum.jpg','logo pcso.png','logo kentucky.png',
+    'logo california.png','logo florida.png','logo newyork.png',
+    'logo nevada.png','logo oregon.png','logo CAROLINa.png',
+    'logo bulseye.png','logo king kong.png','logo hoki draw.png',
+    'logo toto mali.png','logo chealse.png'
+  ]
+  var SHIO_DIR='SHIO HOKBEN/';
+  var ZIA_DIR='Shio Zia/';
+  var SHIO=['shio tikus.png','shio kerbau.png','shio harimau.png','shio kelinci.png','shio naga.png','shio ular.png','shio kuda.png','shio kambing.png','shio monyet.png','shio ayam.png','shio anjing.png','shio babi.png'];
+  var SYAIR=[
+    "Bunga mekar di taman indah,\nAngka jitu membawa berkah.\nSatu dua tiga empat lima,\nRezeki mengalir tiada tara.",
+    "Air mengalir ke laut luas,\nPetunjuk datang terang dan jelas.\nHitung baik angka pilihan,\nMudah-mudahan turun keberuntungan.",
+    "Bintang bersinar di langit malam,\nAngka turun dari kedalaman alam.\nSemoga hoki menyertai kita,\nRezeki lancar tiada dusta.",
+    "Naga emas terbang melayang,\nBawa hoki sepanjang zaman.\nAngka sakti telah tertulis,\nRezeki mengalir tiada habis.",
+    "Bulan purnama bersinar terang,\nAngka jitu kan datang serang.\nSemua petunjuk sudah nyata,\nKemenangan ada di mata.",
+    "Singa mengaum di padang luas,\nAngka hadir terang dan jelas.\nTiga enam delapan sembilan,\nKemenangan ada di tangan.",
+    "Awan berarak di langit biru,\nPetunjuk angka datang selalu.\nSemua hewan membawa tanda,\nNomor jitu ada di sana.",
+    "Dari timur matahari terbit,\nAngka jitu makin mendekat.\nHitung cermat dan teliti,\nRezeki datang pasti.",
+    "Lautan luas penuh misteri,\nAngka sakti hadir kembali.\nDua angka di depan mata,\nHoki datang membawa serta.",
+    "Pohon bambu tumbuh tinggi,\nAngka jitu turun hari ini.\nDua kali tiga sama enam,\nKemenangan pasti akan datang.",
+    "Di balik awan ada cahaya,\nAngka berkilau penuh pesona.\nSemua bilangan sudah terpilih,\nKeberuntungan datang berlipih.",
+    "Roda berputar tiada henti,\nAngka jitu datang kembali.\nSatu hingga sembilan berjajar,\nRezeki mengalir semakin besar."
+  ];
+
+  var now=new Date();
+  var target=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  var seed0=target.getFullYear()*10000+(target.getMonth()+1)*100+target.getDate();
+  var seed=seed0;
+  function rng(){ seed=(seed*1103515245+12345)&0x7fffffff; return seed/0x7fffffff; }
+  function pick(arr){ return arr[Math.floor(rng()*arr.length)]; }
+  function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){var j=Math.floor(rng()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;} return a; }
+  function hash32(n){ n=n>>>0; n=(((n>>>16)^n)*0x45d9f3b)>>>0; n=(((n>>>16)^n)*0x45d9f3b)>>>0; n=((n>>>16)^n)>>>0; return n; }
+  // reseed acak per-kategori supaya tiap jenis (shio, pasaran, dst) tersebar & tidak terkait
+  function reseed(off){ seed=(hash32((seed0*2654435761 + off*2246822519)>>>0)&0x7fffffff); }
+
+  var M=['JANUARI','FEBRUARI','MARET','APRIL','MEI','JUNI','JULI','AGUSTUS','SEPTEMBER','OKTOBER','NOVEMBER','DESEMBER'];
+  var dateEl=document.getElementById('date-txt');
+  dateEl.textContent=target.getDate()+' '+M[target.getMonth()]+' '+target.getFullYear();
+
+  // auto-fit tanggal agar tidak melewati bingkai
+  function fitDate(){
+    var box=document.getElementById('date-box');
+    var maxW=box.clientWidth, size=23;
+    dateEl.style.fontSize=size+'px';
+    while(dateEl.scrollWidth>maxW && size>10){ size-=1; dateEl.style.fontSize=size+'px'; }
+  }
+  fitDate();
+
+  // Jika halaman dibiarkan terbuka melewati pukul 00:00, muat ulang otomatis
+  // agar tanggal, shio, pasaran, angka, dan syair ikut diperbarui.
+  (function refreshAtNextDay(){
+    var nextDay=new Date();
+    nextDay.setHours(24,0,2,0);
+    setTimeout(function(){ window.location.reload(); }, Math.max(1000,nextDay.getTime()-Date.now()));
+  })();
+
+  var VER='?v='+seed0;
+  // PASARAN wajib berganti setiap hari
+  var pasDayNumber = Math.floor(
+      Date.UTC(
+          target.getFullYear(),
+          target.getMonth(),
+          target.getDate()
+      ) / 86400000
+  );
+
+  var pasIndex = (pasDayNumber + 1) % PASARAN.length;
+  var pas = PASARAN[pasIndex];
+
+  // SHIO: wajib berganti setiap pergantian tanggal, tanpa mengulang shio hari sebelumnya.
+  // Menggunakan nomor hari kalender (bukan random), sehingga 12 shio berputar 1x per 12 hari.
+  var dayNumber=Math.floor(Date.UTC(target.getFullYear(),target.getMonth(),target.getDate())/86400000);
+  var shioIndex=((dayNumber%SHIO.length)+SHIO.length)%SHIO.length;
+  var shio=SHIO[shioIndex];
+
+
+  reseed(303);
+  var colok=shuffle([0,1,2,3,4,5,6,7,8,9]).slice(0,4).sort(function(a,b){return a-b;});
+  ['c1','c2','c3','c4'].forEach(function(id,i){document.getElementById(id).textContent=colok[i];});
+
+  reseed(404);
+  var bbfs=shuffle([0,1,2,3,4,5,6,7,8,9]).slice(0,8).sort(function(a,b){return a-b;});
+  document.getElementById('bbfs-num').innerHTML=bbfs.slice(0,4).join(' ')+'<br>'+bbfs.slice(4,8).join(' ');
+
+  reseed(505);
+  var tarung=shuffle([0,1,2,3,4,5,6,7,8,9]).slice(0,5).sort(function(a,b){return a-b;});
+  document.getElementById('tarung-num').textContent=tarung.join('-');
+
+  reseed(606);
+  document.getElementById('syair-txt').innerHTML=pick(SYAIR).replace(/\n/g,'<br>');
+
+  function fit(){
+    var card=document.getElementById('syair-card');
+    var wrap=card.parentElement;
+    var s=wrap.clientWidth/960;
+    card.style.transform='scale('+s+')';
+    wrap.style.height=(960*s)+'px';
+  }
+  fit();
+  if(document.fonts) document.fonts.ready.then(fitDate);
+  window.addEventListener('resize',fit);
+  if(window.ResizeObserver){var wrapObserver=new ResizeObserver(fit);wrapObserver.observe(document.querySelector('.card-wrap'));}
+
+  // Asset discovery runs in the user's browser, not at build time.
+  // Optional exact filenames for ZIATOGEL (leave blank for automatic discovery).
+  var ZIA_ASSETS={background:'',logo:''};
+  var card=document.getElementById('syair-card');
+  var logo=document.getElementById('logo-img'), shioImg=document.getElementById('shio-img');
+  var brandWord=document.getElementById('brand-word'), download=document.getElementById('download-png');
+  var status=document.getElementById('asset-status');
+  var defaultBg=RAW+'background.png';
+  var backgroundImage=null, activeBrand='hokben', revision=0, ready=false;
+  var listingCache={};
+  function assetURL(path){return RAW+path.split('/').map(encodeURIComponent).join('/');}
+  function loadImage(url){return new Promise(function(resolve,reject){
+    var im=new Image(); im.crossOrigin='anonymous';
+    var timer=setTimeout(function(){im.onload=im.onerror=null;reject(new Error('Waktu muat gambar habis'));},12000);
+    im.onload=function(){clearTimeout(timer);resolve(im);};
+    im.onerror=function(){clearTimeout(timer);reject(new Error('Gagal memuat '+url));};
+    im.src=url;
+  });}
+  function listing(dir){
+    if(!listingCache[dir]) listingCache[dir]=(async function(){
+      var controller=new AbortController(); var timeout=setTimeout(function(){controller.abort();},6500);
+      try{
+        var path=dir.split('/').filter(Boolean).map(encodeURIComponent).join('/');
+        var response=await fetch('https://api.github.com/repos/shortcutpro/shortcutpro/contents/'+path+'?ref=main',{signal:controller.signal});
+        if(!response.ok) throw Error('GitHub '+response.status);
+        var entries=await response.json();
+        return Array.isArray(entries)?entries.filter(function(e){return e.type==='file'&&/\.(png|webp|jpe?g|gif)$/i.test(e.name);}):[];
+      }catch(e){delete listingCache[dir];return [];}
+      finally{clearTimeout(timeout);}
+    })();
+    return listingCache[dir];
+  }
+  function normalized(name){return name.toLowerCase().replace(/\.[^.]+$/,'').replace(/[^a-z0-9]/g,'');}
+  function findAnimal(files,animal){
+    var key=normalized(animal).replace(/^shio/,'');
+    return files.find(function(f){return normalized(f.name)===key||normalized(f.name)==='shio'+key;})||files.find(function(f){return normalized(f.name).includes(key);});
+  }
+  function findDecor(files,kind,root){
+    return files.find(function(f){var n=normalized(f.name);return (kind==='background'?/background|backdrop|^bg/.test(n):/logo/.test(n))&&(!root||/zia/.test(n));});
+  }
+  function imageFile(file){return file?assetURL(file.path):'';}
+  // Kedua logo menu dimuat tanpa menunggu pengguna mengganti situs.
+  function setMenuLogo(brand,url){
+    var img=document.getElementById('menu-logo-'+brand);
+    if(!url)return;
+    if(img.getAttribute('src')===url&&!img.hidden)return;
+    img.onload=function(){img.hidden=false;};
+    img.onerror=function(){img.hidden=true;};
+    img.src=url;
+  }
+  function ziaLogoURL(ziaFiles,rootFiles){
+    var file=findDecor(ziaFiles,'logo',false)||findDecor(rootFiles,'logo',true);
+    return ZIA_ASSETS.logo?assetURL(ZIA_ASSETS.logo):imageFile(file);
+  }
+  async function loadMenuLogos(){
+    setMenuLogo('hokben',RAW+'logo-mobile.png');
+    if(ZIA_ASSETS.logo){setMenuLogo('zia',assetURL(ZIA_ASSETS.logo));return;}
+    var results=await Promise.all([listing(ZIA_DIR),listing('')]);
+    setMenuLogo('zia',ziaLogoURL(results[0],results[1]));
+  }
+  async function selectBrand(brand){
+    var token=++revision;activeBrand=brand;ready=false;download.disabled=true;
+    card.dataset.brand=brand;
+    document.querySelectorAll('[data-brand] button,button[data-brand]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.brand===brand));});
+    try{localStorage.setItem('syair-brand',brand);}catch(e){}
+    status.textContent='Memuat gambar '+(brand==='zia'?'ZIATOGEL':'HOKBENTOTO')+'…';
+    // Remove old brand assets while changing themes.
+    shioImg.removeAttribute('src');logo.removeAttribute('src');logo.hidden=true;brandWord.hidden=true;
+    card.style.backgroundImage='none';
+    try{
+      var animalUrl=RAW+enc(brand==='zia'?ZIA_DIR:SHIO_DIR,shio)+VER;
+      var bgUrl=defaultBg, logoUrl=RAW+'logo-mobile.png';
+      var warnings=[];
+      if(brand==='zia'){
+        var results=await Promise.all([listing(ZIA_DIR),listing('')]);
+        var ziaFiles=results[0], rootFiles=results[1];
+        var animalFile=findAnimal(ziaFiles,shio);
+        if(animalFile) animalUrl=imageFile(animalFile)+VER;
+        var bgFile=findDecor(ziaFiles,'background',false)||findDecor(rootFiles,'background',true);
+        bgUrl=ZIA_ASSETS.background?assetURL(ZIA_ASSETS.background):imageFile(bgFile)||defaultBg;
+        logoUrl=ziaLogoURL(ziaFiles,rootFiles);
+        setMenuLogo('zia',logoUrl);
+        if(bgUrl===defaultBg) warnings.push('Background memakai template asli');
+        if(!logoUrl) warnings.push('Logo ZIA belum ditemukan; memakai tulisan ZIATOGEL');
+      }
+      if(token!==revision)return;
+      var images=await Promise.all([loadImage(bgUrl),loadImage(animalUrl),loadImage(RAW+enc(PAS_DIR,pas)+VER),logoUrl?loadImage(logoUrl).catch(function(){return null;}):Promise.resolve(null)]);
+      if(token!==revision)return;
+      if(!images[3]&&brand==='hokben')throw Error('Logo HOKBENTOTO gagal dimuat.');
+      backgroundImage=images[0];card.style.backgroundImage='url("'+bgUrl+'")';
+      shioImg.src=images[1].src;shioImg.alt=shio.replace(/^shio |\.png$/g,'');
+      document.getElementById('pas-img').src=images[2].src;
+      if(images[3]){logo.src=images[3].src;logo.hidden=false;}
+      else{brandWord.hidden=false;if(logoUrl)warnings.push('Logo ZIA gagal dimuat; memakai tulisan ZIATOGEL');}
+      if(document.fonts)await document.fonts.ready;
+      await Promise.all([shioImg.decode(),document.getElementById('pas-img').decode(),images[3]?logo.decode():Promise.resolve()]);
+      if(token!==revision)return;
+      fitDate();ready=true;download.disabled=false;
+      status.textContent=warnings.length?warnings.join(' · '):'Siap diunduh · PNG 960 × 960 px';
+    }catch(err){if(token!==revision)return;status.textContent='Gambar belum lengkap. '+err.message+' Klik pilihan situs untuk mencoba lagi.';}
+  }
+  document.querySelectorAll('button[data-brand]').forEach(function(b){b.addEventListener('click',function(){selectBrand(b.dataset.brand);});});
+
+  // Native canvas export: full-size PNG, independent of the preview zoom and toolbar.
+  function drawFitted(ctx,img,x,y,w,h,cover){
+    var scale=cover?Math.max(w/img.naturalWidth,h/img.naturalHeight):Math.min(w/img.naturalWidth,h/img.naturalHeight);
+    var dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;
+    ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);
+  }
+  function drawText(ctx,el,x,y){
+    var style=getComputedStyle(el),fontSize=parseFloat(style.fontSize),lineHeight=parseFloat(style.lineHeight)||fontSize*1.2;
+    var lines=el.innerHTML.split(/<br\s*\/?\s*>/i).map(function(line){var temp=document.createElement('span');temp.innerHTML=line;return temp.textContent;});
+    ctx.save();ctx.font=style.fontStyle+' '+style.fontWeight+' '+style.fontSize+' '+style.fontFamily;
+    ctx.fillStyle=style.color;ctx.shadowColor='rgba(0,0,0,.95)';ctx.shadowBlur=8;ctx.shadowOffsetY=2;
+    ctx.textBaseline='alphabetic';
+    var spacing=parseFloat(style.letterSpacing)||0;
+    function width(line){return ctx.measureText(line).width+Math.max(0,line.length-1)*spacing;}
+    var blockWidth=el.offsetWidth;
+    lines.forEach(function(line,i){
+      var metrics=ctx.measureText(line),asc=metrics.fontBoundingBoxAscent||fontSize*.8,desc=metrics.fontBoundingBoxDescent||fontSize*.2;
+      var start=x+(blockWidth-width(line))/2, baseline=y+i*lineHeight+(lineHeight-asc-desc)/2+asc;
+      if(spacing===0){ctx.fillText(line,start,baseline);}else{
+        Array.from(line).forEach(function(ch){ctx.fillText(ch,start,baseline);start+=ctx.measureText(ch).width+spacing;});
+      }
+    });ctx.restore();
+  }
+  download.addEventListener('click',async function(){
+    if(!ready)return;
+    var token=revision;download.disabled=true;
+    try{
+      if(document.fonts)await document.fonts.ready;
+      if(token!==revision)return;
+      var canvas=document.createElement('canvas');canvas.width=canvas.height=960;
+      var ctx=canvas.getContext('2d');ctx.imageSmoothingQuality='high';
+      ctx.fillStyle='#17130c';ctx.fillRect(0,0,960,960);
+      drawFitted(ctx,backgroundImage,0,0,960,960,true);
+      card.querySelectorAll('.el').forEach(function(el){
+        var x=parseFloat(el.style.left)+2,y=parseFloat(el.style.top)+2;
+        var img=el.querySelector('img');
+        if(img&&!img.hidden&&img.complete&&img.naturalWidth){
+          ctx.save();ctx.shadowColor='rgba(200,150,44,.75)';ctx.shadowBlur=img.id==='logo-img'?14:18;
+          drawFitted(ctx,img,x,y,img.offsetWidth,img.offsetHeight,false);ctx.restore();
+        }
+        var text=el.querySelector('.gt,.gt-syair,#brand-word');
+        if(text&&!text.hidden){
+          var extra=text.id==='date-txt'?(el.clientWidth-text.offsetWidth)/2:0;
+          drawText(ctx,text,x+extra,y);
+        }
+      });
+      ctx.strokeStyle='#B8860B';ctx.lineWidth=2;ctx.strokeRect(1,1,958,958);
+      var blob=await new Promise(function(resolve){canvas.toBlob(resolve,'image/png');});
+      if(!blob)throw Error('PNG gagal dibuat');
+      if(token!==revision)return;
+      var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Syair_'+(activeBrand==='zia'?'ZIATOGEL':'HOKBENTOTO')+'_'+seed0+'.png';
+      document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},30000);
+    }catch(err){status.textContent='Gagal mengunduh PNG: '+err.message;}
+    finally{if(token===revision)download.disabled=!ready;}
+  });
+  var initial='hokben';try{if(localStorage.getItem('syair-brand')==='zia')initial='zia';}catch(e){}
+  loadMenuLogos();
+  selectBrand(initial);
+
+})();
+</script>
+</body>
+</html>
